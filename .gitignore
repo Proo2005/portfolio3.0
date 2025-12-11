@@ -1,0 +1,13 @@
+# Node modules
+node_modules/
+front/node_modules/
+back/node_modules/
+
+# Environment files
+*.env
+front/.env.local
+back/.env.local
+
+# Build outputs
+front/.next/
+back/dist/
