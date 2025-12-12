@@ -1,12 +1,35 @@
 {
-  "name": "erwrasads",
-  "age": "232asaSas",
-  "hobby": "4sdffsd ",
+  "name": "Prodipta chakraborty",
+  "age": "21",
+  "hobby": "gym , gaming  , adventure",
   "education": [
     {
-      "college": " dfdsf",
-      "year": "2312",
-      "gpa": "213213"
+      "college": "Institute of Engineering and Management",
+      "year": "2023",
+      "gpa": "8.9"
+    },
+    {
+      "college": "Aditya Academy Senior Secondary",
+      "year": "2023",
+      "gpa": "89"
+    },
+    {
+      "college": "W.W.A Cossipore English School",
+      "year": "2021",
+      "gpa": "85"
     }
-  ]
+  ],
+  "emails": [
+    "prochak1922@gmail.com"
+  ],
+  "phones": [
+    "9836262861"
+  ],
+  "socials": {
+    "instagram": "https://www.instagram.com/",
+    "facebook": "https://www.instagram.com/",
+    "twitter": "https://www.instagram.com/",
+    "linkedin": "https://www.instagram.com/",
+    "github": "https://github.com/Proo2005"
+  }
 }
